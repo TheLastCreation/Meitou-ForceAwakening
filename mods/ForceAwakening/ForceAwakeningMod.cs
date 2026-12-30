@@ -32,6 +32,7 @@ public sealed class ForceAwakeningMod : IMod, IModDataPhase
 
     public void Initialize(ModContext context)
     {
+        context.AddTranslations("MeitouRussian");
         ModId = context.Id;
         ForceTexts.Load(context);
         Config = ForceConfig.Read(context.Folder, context.Log);

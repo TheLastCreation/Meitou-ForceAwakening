@@ -1,0 +1,64 @@
+msgid ""
+msgstr ""
+"Language: ru_RU\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "The Force"
+msgstr "Сила"
+
+msgid "Force: skill mode"
+msgstr "Сила: режим мастерства"
+
+msgid "Force: grimoire"
+msgstr "Сила: Гримуар"
+
+msgid "Jedi and Sith in the same group"
+msgstr "Джедаи и ситхи в одной группе"
+
+msgid "The original's force_mixed_sides: off keeps one side of the Force per squad."
+msgstr "Оригинальный s force_mixed_sides: off держит одну сторону Силы на отряд."
+
+msgid "Skill sound volume"
+msgstr "Громкость звуков способностей"
+
+msgid "The original's sound_volume (1 = 100 %, 0 = silent)."
+msgstr "Оригинальный звук_объем (1 = 100 %, 0 = тишина)."
+
+msgid "Hear only my characters' skills"
+msgstr "Услышьте только навыки моих персонажей"
+
+msgid "The original's sound_who=party."
+msgstr "Оригинальное название: Who=Party"
+
+msgid "Casting circle"
+msgstr "Литейный круг"
+
+msgid "The original's circle: on the ground, at the knees, at the waist, or hidden."
+msgstr "Круг оригинала: на земле, на коленях, на талии или скрытый."
+
+msgid "Dark Rage"
+msgstr "Темная ярость"
+
+msgid "Battle Meditation"
+msgstr "Битва медитация"
+
+msgid "Smuggler's Luck"
+msgstr "Удача контрабандиста"
+
+msgid "Mind Trick"
+msgstr "Уловка разума"
+
+msgid "Force Choke"
+msgstr "Удушье силой"
+
+msgid "BRAINWASH_MINE"
+msgstr "Брейнваш_Майн"
+
+msgid "Book"
+msgstr "Книга"
+
+msgid "GRIM_TITLE"
+msgstr "Название: GRIM_TITLE"
+
+msgid "GRIM_BRAINWASH"
+msgstr "Грейм-Брейнваш"
